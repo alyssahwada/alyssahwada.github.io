@@ -23,7 +23,6 @@ body {
     color: white;
     padding: 20px 8%;
 
-    /* Flexbox layout number one */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -38,7 +37,7 @@ body {
 }
 
 .logo-star {
-    color: #ffb6d9;
+    color: #b6d7ff;
     font-size: 30px;
 }
 
@@ -56,7 +55,6 @@ body {
     transition: color 0.3s ease;
 }
 
-/* Pseudo-class */
 .series-nav a:hover {
     color: #b6c0ff;
 }
