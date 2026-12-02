@@ -1,4 +1,4 @@
-/* Required comment word: superfluous */
+/* superfluous */
 
 * {
     margin: 0;
@@ -15,10 +15,11 @@ body {
     background-color: #43dcf4;
     color: #333333;
     line-height: 1.6;
+}
 
 /* Header and logo */
 .series-header {
-    background-color: #43dcf4;
+    background-color: #3b153d;
     color: white;
     padding: 20px 8%;
 
@@ -60,7 +61,6 @@ body {
     color: #b6c0ff;
 }
 
-/* Homepage hero */
 .hero {
     min-height: 430px;
     padding: 90px 8%;
@@ -69,17 +69,15 @@ body {
     justify-content: center;
     text-align: center;
     color: white;
+    opacity: 0.5;
 
-   background:
-    linear-gradient(
-        rgba(40, 10, 40, 0.7),
-        rgba(40, 10, 40, 0.7)
-    ),
-    url("https://lightroom.adobe.com/shares/10f1637b5ece40eeb25f87f135b3da7d/albums/f35201cb5ba64da9bd81c91c07c0afc1/assets/c10a8af8b8744c79bef83c5ed8ab368b");
+    background:
+        linear-gradient(rgba(40, 10, 40, 0.7),
+        rgba(40, 10, 40, 0.7)),
+        url("CC\ -\ Iolani\ Comp32\ \(1\).jpg");
 
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 
 .hero-content {
@@ -103,7 +101,6 @@ background-repeat: no-repeat;
     margin-bottom: 25px;
 }
 
-/* Buttons */
 .main-button {
     display: inline-block;
     background-color: #e85d9e;
@@ -121,7 +118,6 @@ background-repeat: no-repeat;
     transform: translateY(-3px);
 }
 
-/* About section */
 .about {
     padding: 55px 10%;
     text-align: center;
@@ -133,7 +129,6 @@ background-repeat: no-repeat;
     margin: 15px auto 0;
 }
 
-/* Programs section */
 .programs {
     padding: 55px 7%;
     text-align: center;
@@ -151,7 +146,6 @@ background-repeat: no-repeat;
     margin-bottom: 30px;
 }
 
-/* Flexbox layout number two */
 .series-grid {
     display: flex;
     flex-wrap: wrap;
@@ -169,7 +163,6 @@ background-repeat: no-repeat;
                 box-shadow 0.3s ease;
 }
 
-/* Pseudo-class */
 .program-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 10px 20px rgba(59, 21, 61, 0.2);
@@ -192,7 +185,6 @@ background-repeat: no-repeat;
     font-size: 14px;
 }
 
-/* Contact section */
 .contact {
     text-align: center;
     padding: 55px 20px;
@@ -203,20 +195,18 @@ background-repeat: no-repeat;
     margin: 15px 0 25px;
 }
 
-/* Footer */
 .series-footer {
     background-color: #3b153d;
     color: white;
     padding: 25px 15px;
     text-align: center;
 
-    /* Flexbox layout number three */
+
     display: flex;
     flex-direction: column;
     gap: 5px;
 }
 
-/* Required animation: name starts with angle */
 @keyframes angleAppear {
     from {
         opacity: 0;
@@ -229,7 +219,6 @@ background-repeat: no-repeat;
     }
 }
 
-/* Responsive design */
 @media (max-width: 600px) {
     .series-header {
         justify-content: center;
