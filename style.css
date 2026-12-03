@@ -78,6 +78,17 @@ body {
     background-position: center;
 }
 
+.image-container {
+  display: flex;
+  justify-content: center;
+}
+
+.image-container img {
+  max-width: 100%; 
+  height: auto;
+}
+
+
 .hero-content {
     max-width: 700px;
     animation: angleAppear 1.2s ease;
